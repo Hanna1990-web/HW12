@@ -132,7 +132,6 @@ legend {
 nav a:hover,
 nav a:focus {
   color: purple;
-  text-decoration: underline;
   background-color: rgb(216, 157, 164);
   transform: scale(1.25);
 }
@@ -214,7 +213,6 @@ footer address a {
 footer address a:hover,
 footer address a:focus {
   color: purple;
-  text-decoration: underline;
 }
 button {
   cursor: pointer;
